@@ -1,4 +1,4 @@
-FROM node:26.13.0-alpine AS builder
+FROM node:26.13.1-alpine AS builder
 
 WORKDIR /workspace
 
@@ -8,7 +8,7 @@ COPY . .
 RUN yarn install --immutable
 RUN yarn build
 
-FROM node:26.13.0-alpine
+FROM node:26.13.1-alpine
 WORKDIR /
 EXPOSE 3000
 
